@@ -7,7 +7,6 @@ Welcome to the cockpit wiki!
 - duplicate items action in list view
 - file picker: delete / create folders
 - mediamanager: copy / paste / move files functionality 
-- import/export collections
 - default upload folder to allow just drag'n drop files into browser window (gallery)
 - events overview page
 - module / add-ons manager | installer
