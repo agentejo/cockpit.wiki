@@ -11,4 +11,4 @@ Welcome to the cockpit wiki!
 - events overview page
 - module / add-ons manager | installer
 
-js-api-query-examples
+[Javascript API Query Examples](js_api_query_examples)
