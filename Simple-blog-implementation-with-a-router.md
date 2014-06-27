@@ -25,7 +25,7 @@ let's edit index.php now:
 <?php
 
 //include cockpit
-include_unce('cockpit/bootstrap.php');
+include_once('cockpit/bootstrap.php');
 ```
 
 So now you've loaded the Cockpit API but also registered its autoloader. We can now create our Lime app.
@@ -34,7 +34,7 @@ So now you've loaded the Cockpit API but also registered its autoloader. We can 
 <?php
 
 //include cockpit
-include_unce('cockpit/bootstrap.php');
+include_once('cockpit/bootstrap.php');
 
 
 $app = new Lime\App();
