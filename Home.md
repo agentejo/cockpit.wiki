@@ -2,8 +2,10 @@ Welcome to the cockpit wiki!
 
 ## Roadmap
 
-- related collection items
-- auto updater 
+- ~~related collection items~~
+- ~~auto updater~~
+- edit region template group rights
+- query editor for datastore table view
 - duplicate items action in list view
 - file picker: delete / create folders
 - mediamanager: copy / paste / move files functionality 
