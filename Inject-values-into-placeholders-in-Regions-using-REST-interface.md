@@ -17,3 +17,11 @@ Where your 'welcome' Region template is
 `Hi <?=$_GET['firstname']?>,`
 
 `Isn't <?=$_GET['town']?> a fantastic place to live!`
+
+would result in
+
+> Hi John
+
+> Isn't Basingstoke a fantastic place to live!`
+
+And as the placeholder is just PHP you could perform calculations or anything you'd like.
