@@ -14,3 +14,5 @@ Welcome to the cockpit wiki!
 - module / add-ons manager | installer
 
 [Javascript API Query Examples](JS API Query Examples)
+
+[List of CMSs which work with CockPit](CMS for CockPit)
