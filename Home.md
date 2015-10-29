@@ -14,7 +14,7 @@ Welcome to the cockpit wiki!
 - module / add-ons manager | installer
 
 
-[Resources / Support / Community](resources-support-community)
+[Resources / Support / Community](Resources, Support, Community)
 
 [Javascript API Query Examples](JS API Query Examples)
 
