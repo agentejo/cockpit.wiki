@@ -13,6 +13,9 @@ Welcome to the cockpit wiki!
 - events overview page
 - module / add-ons manager | installer
 
+
+[Resources / Support / Community](resources-support-community)
+
 [Javascript API Query Examples](JS API Query Examples)
 
 [List of CMSs which work with CockPit](CMS for CockPit)
