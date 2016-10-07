@@ -1,5 +1,6 @@
 ## Select
 Select from a predefined list of options.
+
 `{
   "options": [
     "opt1",
@@ -10,6 +11,7 @@ Select from a predefined list of options.
 
 ## Collectionlink
 Link to an existing entry from a collection.
+
 `{
   "link": "collectionName",
   "multiple": true
