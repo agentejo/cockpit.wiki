@@ -1,3 +1,11 @@
+## Collectionlink
+Link to an existing entry from a collection.
+
+`{
+  "link": "collectionName",
+  "multiple": true
+}`
+
 ## Select
 Select from a predefined list of options.
 
@@ -7,12 +15,4 @@ Select from a predefined list of options.
     "opt2",
     "opt3"
   ]
-}`
-
-## Collectionlink
-Link to an existing entry from a collection.
-
-`{
-  "link": "collectionName",
-  "multiple": true
 }`
