@@ -1,21 +1,21 @@
 ## Collectionlink
 Link to an existing entry from a collection.
 
-`{
-  "link": "collectionName",
-  "multiple": true
-}`
+    {
+      "link": "collectionName",
+      "multiple": true
+    }
 
 ## Select
 Select from a predefined list of options.
 
-`{
-  "options": [
-    "opt1",
-    "opt2",
-    "opt3"
-  ]
-}`
+    {
+      "options": [
+        "opt1",
+        "opt2",
+        "opt3"
+      ]
+    }
 
 ## Set and Repeater Fields
 Both accept fields option of the following format:
@@ -63,4 +63,4 @@ Set fields will render all included fields in a group. Repeater fields will offe
     	}
     ]
 
-This allows you to make groups of fields available as 'presets' in your repeater.
+This allows you to make groups of fields available as presets in your repeater.
