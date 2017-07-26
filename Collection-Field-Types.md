@@ -20,18 +20,19 @@ Select from a predefined list of options.
 ## Set and Repeater Fields
 Both accept fields option of the following format:
 
-    “fields”: [
+    {
+"fields": [
     	{
-    		“type”:”text”,
-    		“name”:”myTextField”
-    		“label”:”My Text Field”
+    		"type":"text",
+    		"name":"myTextField",
+    		"label":"My Text Field"
     	},
     	{
-    		“type”:”wysiwyg”,
-    		“name”:”myWYSIWYGField”,
-    		“label”:”My WYSIWYG Field"
+    		"type":"wysiwyg",
+    		"name":"myWYSIWYGField",
+    		"label":"My WYSIWYG Field"
     	}
-    ]
+    ]}
 
 
 
