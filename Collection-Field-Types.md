@@ -20,7 +20,7 @@ Select from a predefined list of options.
 ## Set and Repeater Fields
 Both accept fields option of the following format:
 
-    {
+    `{
 "fields": [
     	{
     		"type":"text",
@@ -32,7 +32,7 @@ Both accept fields option of the following format:
     		"name":"myWYSIWYGField",
     		"label":"My WYSIWYG Field"
     	}
-    ]}
+    ]}`
 
 
 
