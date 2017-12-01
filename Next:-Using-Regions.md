@@ -1,0 +1,17 @@
+# Using Regions in Cockpit Next
+
+About Regions: [https://getcockpit.com/documentation/modules/regions](https://getcockpit.com/documentation/modules/regions)
+
+
+## Region Fields
+Region fields allow you to easily change values, parameters and even whole sections of code within the Region Template.
+
+Here's an example. I have a Region which builds a Bootstrap Carousel. Each slide in the carousel is taken from a CarouselSigns Collection. When someone wants to add a slide they add another entry to the collection. They don't need to touch the Carousel Region. But what if you want to change the speed of the carousel? This can be done by adding a Region Field, say, 'slidedelay':
+
+![Region Field](https://www.screencast.com/t/ecL85bbgr7)
+
+![Region Field Config](https://www.screencast.com/t/IBYMFRmDn6)
+
+And now you can use the value entered in the Template:
+
+![Using Field in Template](https://www.screencast.com/t/nIZ0rzXW11)
