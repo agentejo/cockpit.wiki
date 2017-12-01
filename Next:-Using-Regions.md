@@ -38,7 +38,7 @@ You can choose from a large number of field types when creating a Region Field:
 * object
 * password
 * rating
-* [repeater](https://plus.google.com/112931191383725499986/posts/gqENxhLYkSj)
+* [repeater](https://plus.google.com/112931191383725499986/posts/gqENxhLYkSj) [link](https://github.com/agentejo/cockpit/issues/409)
 * select
 * set
 * tags
