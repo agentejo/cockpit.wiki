@@ -15,3 +15,35 @@ Here's an example. I have a Region which builds a Bootstrap Carousel. Each slide
 And now you can use the value entered in the Template:
 
 [Using Field in Template](https://www.screencast.com/t/nIZ0rzXW11)
+
+### Region Field - Field Types
+You can choose from a large number of field types when creating a Region Field:
+
+access-list</option>
+asset
+boolean
+code
+color
+colortag
+date
+file
+gallery
+html
+image
+layout
+layout-grid
+location
+markdown
+multipleselect
+object
+password
+rating
+repeater
+select
+set
+tags
+text
+textarea
+time
+wysiwyg
+collectionlink
