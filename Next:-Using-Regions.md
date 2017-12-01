@@ -47,3 +47,7 @@ You can choose from a large number of field types when creating a Region Field:
 * time
 * wysiwyg
 * collectionlink
+
+##Using Region from your front end
+
+Want to fetch the Region fields just as JSON (and not the template)? Read [this](https://github.com/agentejo/cockpit/issues/493)
