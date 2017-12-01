@@ -38,7 +38,7 @@ You can choose from a large number of field types when creating a Region Field:
 * object
 * password
 * rating
-* repeater
+* [repeater](https://plus.google.com/112931191383725499986/posts/gqENxhLYkSj)
 * select
 * set
 * tags
