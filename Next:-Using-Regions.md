@@ -30,7 +30,7 @@ You can choose from a large number of field types when creating a Region Field:
 * gallery
 * html
 * image
-* layout
+* [layout](https://plus.google.com/+ArturHeinze/posts/imfLHmvtbhv)
 * layout-grid
 * location
 * markdown
