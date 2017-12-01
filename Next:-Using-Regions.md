@@ -57,5 +57,7 @@ I also find IntercoolerJS useful (http://intercoolerjs.org/) as you can fetch co
 
 `<div ic-src="https://_mydomain.com_/cockpit/api/regions/get/_lateststockprice_?token=_<mytoken>_" ic-poll="5s">Your Region Will Appear Here</div>`
 
+Want to pass values in from your front or back end to tailor your Region? Read [this](https://github.com/agentejo/cockpit/wiki/Inject-values-into-placeholders-in-Regions-using-REST-interface)
+
 
 Want to fetch the Region fields just as JSON (and not the template)? Read [this](https://github.com/agentejo/cockpit/issues/493)
