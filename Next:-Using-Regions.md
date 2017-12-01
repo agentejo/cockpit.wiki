@@ -50,4 +50,12 @@ You can choose from a large number of field types when creating a Region Field:
 
 ## Using Regions in your front end
 
+You can fetch the contents of you Region using the REST API e.g.
+https://_mydomain.com_/cockpit/api/regions/get/_myregionname_?token=_<mytoken>_
+
+I also find IntercoolerJS useful (http://intercoolerjs.org/) as you can fetch content declaritively, rather than programmatically using JS or jQuery. e.g.
+
+`<div ic-src="https://_mydomain.com_/cockpit/api/regions/get/_lateststockprice_?token=_<mytoken>_" ic-poll="5s">Your Region Will Appear Here</div>`
+
+
 Want to fetch the Region fields just as JSON (and not the template)? Read [this](https://github.com/agentejo/cockpit/issues/493)
