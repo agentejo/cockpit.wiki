@@ -38,7 +38,7 @@ Both accept fields option of the following format:
 
 
 Set fields will render all included fields in a group. Repeater fields will offer all included fields as instantiatable members of a list. You can even combine the two (the following example would go in the options block for a repeater field):
-
+```
 {
   "fields": [
     {
@@ -66,5 +66,5 @@ Set fields will render all included fields in a group. Repeater fields will offe
     }
   ]
 }
-
+```
 This allows you to make groups of fields available as presets in your repeater.
