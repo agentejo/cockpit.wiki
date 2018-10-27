@@ -37,7 +37,45 @@ Both accept fields option of the following format:
 
 
 
-Set fields will render all included fields in a group. Repeater fields will offer all included fields as instantiatable members of a list. You can even combine the two (the following example would go in the options block for a repeater field):
+Set fields will render all included fields in a group. Repeater fields will offer all included fields as instantiatable members of a list.
+
+
+
+## Nested Sets Within Repeaters
+
+A set can be used as the field type for repeater, allowing multiple sets with predefined fields to be instantiated. You can even combine the two (the following examples would go in the options block for a repeater field).
+
+**Multiple authors each with a first/middle/last name field**
+```
+{
+  "field": {
+    "type": "set",
+    "name": "author",
+    "label": "Individual Author",
+    "options": {
+      "fields": [
+        {
+          "name": "first",
+          "type": "text",
+          "label": "First Name"
+        },
+        {
+          "name": "middle",
+          "type": "text",
+          "label": "Middle"
+        },
+        {
+          "name": "last",
+          "type": "text",
+          "label": "Last"
+        }
+      ]
+    }
+  }
+}
+```
+
+**Repeater with a choice between a set and WYSIWYG field**
 ```
 {
   "fields": [
@@ -67,4 +105,5 @@ Set fields will render all included fields in a group. Repeater fields will offe
   ]
 }
 ```
+
 This allows you to make groups of fields available as presets in your repeater.
