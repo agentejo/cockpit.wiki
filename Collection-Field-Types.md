@@ -3,7 +3,8 @@ Link to an existing entry from a collection.
 
     {
       "link": "collectionName",
-      "multiple": true
+      "multiple": true,
+      "display": "fieldName"
     }
 
 ## Select
